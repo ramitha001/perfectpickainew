@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b74d4b01.css",
+    "main.js": "/static/js/main.0a55389e.js",
+    "static/js/453.2c84b9a8.chunk.js": "/static/js/453.2c84b9a8.chunk.js",
+    "static/media/theme_christmas.jpg": "/static/media/theme_christmas.3625709d9b32b2ab4528.jpg",
+    "static/media/theme_halloween.jpg": "/static/media/theme_halloween.8a58754a34dbb55ec806.jpg",
+    "static/media/theme_street.jpg": "/static/media/theme_street.43cc18981d7be56fe16d.jpg",
+    "static/media/indoor_party.jpg": "/static/media/indoor_party.b09db991bf3d5dec0c29.jpg",
+    "static/media/outdoor_party.jpg": "/static/media/outdoor_party.c08a4cead2a40dcdd67c.jpg",
+    "static/media/general.jpg": "/static/media/general.28135db8e978f63c0f05.jpg",
+    "static/media/funeral.jpg": "/static/media/funeral.b8f51a0b1c3146643234.jpg",
+    "static/media/ai_banner.png": "/static/media/ai_banner.8d0567de3d0aff68dced.png",
+    "static/media/wedding.jpg": "/static/media/wedding.129aacf6b0032a25f76c.jpg",
+    "static/media/competition_banner.png": "/static/media/competition_banner.d08069c6db18dfcc23b4.png",
+    "static/media/main_logo.png": "/static/media/main_logo.971c81849fd693751de9.png",
+    "static/media/slick.svg": "/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/index.html",
+    "main.b74d4b01.css.map": "/static/css/main.b74d4b01.css.map",
+    "main.0a55389e.js.map": "/static/js/main.0a55389e.js.map",
+    "453.2c84b9a8.chunk.js.map": "/static/js/453.2c84b9a8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b74d4b01.css",
+    "static/js/main.0a55389e.js"
+  ]
+}
